@@ -1,3 +1,10 @@
+## [3.4.5-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Clean up build dependencies.
+
 ## [3.4.4] - 2026-12-04
 ### Changed
 - Update package dependencies. [#55621] [#55623]
@@ -375,6 +382,7 @@
 
 - Build: Refactored (aligned build system with Gridicons).
 
+[3.4.5-alpha]: https://github.com/Automattic/social-logos/compare/v3.4.4...v3.4.5-alpha
 [3.4.4]: https://github.com/Automattic/social-logos/compare/v3.4.3...v3.4.4
 [3.4.3]: https://github.com/Automattic/social-logos/compare/v3.4.2...v3.4.3
 [3.4.2]: https://github.com/Automattic/social-logos/compare/v3.4.1...v3.4.2
